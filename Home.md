@@ -1,3 +1,12 @@
+## What about including external content in documentation?
+
+We recommend doing this as a pre-processing step. An example is in the [partial example](https://github.com/mapbox/docbox/compare/partial-example): it
+
+* Has doc sources in content-template
+* Includes [lodash](https://lodash.com/) for templating
+* Includes a short [template.js](https://github.com/mapbox/docbox/blob/7c0acf89c83f735a8361a1efcf970f525a0ae626/template.js) file that reads content in content-test, templates it (which inserts JavaScript examples inline)
+* You can `template.js` to template your content. To do this automatically, you can include it in [the build task too](https://github.com/mapbox/docbox/blob/master/package.json#L11) or in [the prestart command](https://docs.npmjs.com/misc/scripts) so it runs before you start the testing server.
+
 ## See Also
 
 Applications that are really similar to Docbox: they generate REST API documentation from Markdown documents.
