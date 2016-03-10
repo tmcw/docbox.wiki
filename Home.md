@@ -1,6 +1,11 @@
 ## What about including external content in documentation?
 
-We recommend doing this as a pre-processing step. An example is in the [partial example](https://github.com/mapbox/docbox/compare/partial-example): it
+We recommend doing this as a pre-processing step. Why?
+
+1. The Markdown files in `content/` should be absolutely literally the content on your website
+2. Our test suite is able to peer into Markdown files, extract JS, JSON, etc., examples and test them in-place, with good errors.
+
+An example is in the [partial example](https://github.com/mapbox/docbox/compare/partial-example): it
 
 * Has doc sources in content-template
 * Includes [lodash](https://lodash.com/) for templating
