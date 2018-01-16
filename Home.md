@@ -26,6 +26,7 @@ Applications that aren't REST API specific
 
 In-depth REST API specs. These don't use Markdown - they use supersets of Markdown or custom formats. These usually aim to do more than documentation - they can generate SDKs, tests, specs. These aim higher and are more complex, and one might say they aim for a different workflow than Docbox
 
+* [ReDoc](https://github.com/Rebilly/ReDoc)
 * [RAML](http://raml.org/)
 * [Swagger](http://swagger.io/)
 * [API Blueprint](https://apiblueprint.org/) + [Apiary](https://apiary.io/)
